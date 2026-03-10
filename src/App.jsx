@@ -5,8 +5,7 @@ import "./assets/css/style.css"
 import {data} from "./assets/js/data";
 import Photo from "./img/1.png";
 import Photo2 from "./img/2.png"
-import Photo3 from "./img/3.png"
-// import { headData } from './assets/js/data';
+import Photo3 from "./img/3.png";
 
 
 export class App extends Component {

@@ -207,7 +207,7 @@ export { data };
 const headData = [
   {
     col1: 1,
-    header: "Original Products"
+    header: "Original Products",
   },
 
   {
